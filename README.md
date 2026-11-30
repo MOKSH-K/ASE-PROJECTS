@@ -1,27 +1,40 @@
-# ASE Club NMIT — About Page
+<div align="center">
 
-Official **About Us** web page for the **Advanced Software Engineering (ASE)** student club at **Nitte Meenakshi Institute of Technology (NMIT), Bengaluru**. Built with vanilla HTML, CSS, and JavaScript featuring a dark-and-amber (`#FFB800`) aesthetic, dual-layered slanted wireframe grid, floating glass pill navigation, and an interactive `mix-blend-mode: difference` cursor X-ray lens.
+# ⚡ ASE Club NMIT — About Page
 
----
+### Re-search. Build. Innovate. One codebase at a time!
 
-## Features
+🌐 [Deployed Link](#) • 📘 [GitHub-Repo Link](#)
 
-- **Enigma-Inspired Hero & Cursor X-Ray Lens:** Giant italicized `ASE` display lockup (`ADVANCED SOFTWARE ENGINEERING · NMIT`) paired with a smooth `requestAnimationFrame` circular inversion lens (`#cursor-lens`) that expands and inverts typography and wireframe layers on hover.
-- **Dual-Layer Wireframe Grid:** Orthogonal and `-8deg` tilted amber blueprint grids (`#FFB800`) across a deep obsidian background (`#0A0A0B`).
-- **Floating Glass Pill Navigation:** Responsive capsule navbar with backdrop blur, scroll progress bar (`#bar`), active amber pill indicator, and mobile drawer toggle.
-- **Interactive Card Spotlights & 3D Tilt:** Pointer-tracked radial border/surface glow and subtle 3D perspective tilt across all value, "Why Join", and team domain cards.
-- **Dynamic Events Showcase & Lightbox:** Auto-rotating tabbed showcase (pauses on hover) with event metadata, fallback poster generator, and full-screen click-to-zoom lightbox (`Escape` or click to close).
-- **Data-Driven Team & Stats:** Automatically computes total featured events, domains, and core member counts with smooth scroll-triggered count-up animations.
-- **Accessibility & Motion Respect:** Automatically disables heavy cursor/tilt animations when `prefers-reduced-motion: reduce` or coarse touch pointers are detected.
+A sleek, interactive About Us page for the **Advanced Software Engineering (ASE)** student club at **Nitte Meenakshi Institute of Technology (NMIT), Bengaluru**—featuring a dark-and-amber wireframe grid, floating glass pill navigation, and a cursor-tracking X-ray inversion lens.
+
+</div>
 
 ---
 
-## Project Structure
+## 📘 About the Project
+
+**ASE Club NMIT — About Page** is a lightweight, zero-dependency, browser-based project crafted with pure **HTML**, **CSS**, and **JavaScript**. Designed around a futuristic dark-and-amber (`#FFB800`) aesthetic, it showcases the club's core philosophy, flagship events (Code Conspiracy, I-Solve, VibeCraft, and Recruitment drives), and domain teams in a fast, data-driven layout.
+
+---
+
+## ✨ Key Highlights
+
+- **🔍 Enigma-Style Cursor X-Ray Lens:** A smooth `requestAnimationFrame` circular inversion lens (`mix-blend-mode: difference`) that tracks your cursor and inverts the giant slanted `ASE` display typography and wireframe grid underneath.
+- **📐 Dual-Layer Amber Wireframe Grid:** Orthogonal and `-8deg` tilted blueprint grids (`#FFB800`) layered across a deep obsidian background (`#0A0A0B`).
+- **💊 Floating Glass Pill Navbar:** Capsule-style navigation with backdrop blur, scroll progress bar, active amber pill indicator, and responsive mobile drawer.
+- **🎴 Interactive Card Spotlights & 3D Tilt:** Pointer-tracked radial glow borders and subtle 3D perspective tilt across value cards, "Why Join" cards, and team domain cards.
+- **🎪 Auto-Rotating Events Showcase & Lightbox:** Interactive tabbed event explorer (pauses on hover) with quick facts, automatic fallback posters, and a full-screen click-to-enlarge lightbox.
+- **📊 Data-Driven Stats & Team Roster:** Automatically calculates total featured events, domains, and core members with scroll-triggered count-up animations.
+
+---
+
+## 🗂️ Project Structure
 
 ```text
-├── about.html                  # Main semantic markup & section layout
-├── about.css                   # Theme variables, wireframe grids, pill nav, lens & card animations
-├── about.js                    # Events/team data store, DOM rendering, lens & tilt physics
+├── about.html                  # Semantic page layout & sections
+├── about.css                   # Dark/amber theme, wireframe grids, pill nav & animations
+├── about.js                    # Events & team data store, DOM rendering, lens & tilt logic
 └── images/
     ├── events/
     │   ├── code-conspiracy.png
@@ -29,4 +42,4 @@ Official **About Us** web page for the **Advanced Software Engineering (ASE)** s
     │   ├── vibecraft.png
     │   └── recruitment.png
     └── team/
-        └── <first-last>.jpg    # Auto-slugified member avatars (falls back to initials)
+        └── <first-last>.jpg    # Auto-slugified member photos (falls back to initials)
