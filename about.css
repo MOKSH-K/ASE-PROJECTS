@@ -41,7 +41,7 @@ a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
 #bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--amber);z-index:200}
 
-/* Enigma-style circular X-Ray / Inversion Lens */
+/* Circular cursor lens */
 #cursor-lens{
   position:fixed;
   top:0;
@@ -49,6 +49,7 @@ img{max-width:100%;display:block}
   width:88px;
   height:88px;
   border-radius:50%;
+  overflow:hidden;
   background:rgba(255,255,255,.72);
   mix-blend-mode:difference;
   pointer-events:none;
@@ -58,7 +59,13 @@ img{max-width:100%;display:block}
   will-change:transform, left, top;
 }
 #cursor-lens.active{transform:translate(-50%, -50%) scale(1)}
-#cursor-lens.expand{width:124px;height:124px}
+#cursor-lens.expand{
+  width:124px;
+  height:124px;
+  background:rgb(185,99,255);
+  mix-blend-mode:normal;
+}
+.cursor-lens-text{position:absolute;inset:0;pointer-events:none}
 
 /* Floating glass pill navbar */
 header{
@@ -335,12 +342,26 @@ footer .amber{color:var(--amber);font-weight:600}
 .grid3 .reveal.in:nth-child(6),
 .team-grid .reveal.in:nth-child(6){transition-delay:.32s}
 
+.scroll-transition:not(.scroll-transition-visible){
+  opacity:0;
+  transform:translateX(48px);
+  transition:opacity .55s ease,transform .55s cubic-bezier(.22,1,.36,1);
+}
+.scroll-transition.scroll-transition-from-left{transform:translateX(-48px)}
+.scroll-transition.scroll-transition-visible{opacity:1;transform:translateX(0)}
+.scroll-transition.scroll-transition-out-left{opacity:0;transform:translateX(-48px)}
+.scroll-transition.scroll-transition-out-right{opacity:0;transform:translateX(48px)}
+
 @media (hover:none), (pointer:coarse), (prefers-reduced-motion:reduce){
   #cursor-lens{display:none}
   .typewriter{animation:none}
   .hero-brand-lockup{animation:none}
   .hero-brand-lockup:hover{transform:none}
   .card,.dom,.btn,.ev-tab,.dom li{transition:none}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .scroll-transition{opacity:1;transform:none;transition:none}
 }
 
 @media(max-width:860px){
